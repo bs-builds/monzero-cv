@@ -1,5 +1,8 @@
 # Monzero (XMZ) — public guides
 
+> ✦ **Happy New Year 2027** ✦  
+> Wishing our players and readers a bright year ahead — play free, no sign-up, at [monzero.cv](https://www.monzero.cv/).
+
 General public material about Monzero (XMZ): guides, wallet and mining information, links, FAQ and news.
 
 Public access: https://monzero.cv
